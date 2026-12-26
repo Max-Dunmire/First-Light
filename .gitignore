@@ -1,0 +1,10 @@
+out/
+signing.*
+*.apk*
+*.jks
+*.p12
+*.keystore
+local.properties
+.idea/
+.gradle/
+*.class
