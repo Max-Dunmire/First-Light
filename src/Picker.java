@@ -26,7 +26,7 @@ final class Picker {
             .setNeutralButton("Enter address", (d, i) -> manual());
         if (saved != null) builder.setNegativeButton("Forget", (d, i) -> {
             home.stopService(new Intent(home, Lamp.class));
-            Daily.prefs(home).edit().remove("address").putBoolean("daily", false)
+            Daily.prefs(home).edit().remove("address").putBoolean("riseEnabled",false).putBoolean("setEnabled",false)
                 .putString("status", "Lamp forgotten").apply();
             Daily.schedule(home);
         });

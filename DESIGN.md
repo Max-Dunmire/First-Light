@@ -1,0 +1,2 @@
+# First Light
+The two times and brightness levels are the main decision. Put them side by side when there is room and stack them for larger text. A dawn or dusk landscape makes the active routine recognizable. Confine gradients to the sky, reflected light and the hue wheel. Use matte night tones for a dim bedroom, warm cream for readings, and peach for selected actions. Native sans numerals keep times legible. Manual controls share the same color editor. Use Android press feedback and direct thumb tracking without idle animation.
